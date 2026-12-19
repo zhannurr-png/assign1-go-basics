@@ -48,10 +48,10 @@ func main() {
 
 func runShapesDemo() {
 	figures := []shapes.Shape{
-		shapes.Rectangle{4, 3},
-		shapes.Circle{1},
-		shapes.Square{2},
-		shapes.Triangle{3, 4, 5},
+		shapes.Rectangle{Width: 4, Height: 3},
+		shapes.Circle{Radius: 1},
+		shapes.Square{Side: 2},
+		shapes.Triangle{SideA: 3, SideB: 4, SideC: 5},
 	}
 	fmt.Println("\n=== Shapes ===")
 	for _, figure := range figures {
@@ -61,8 +61,8 @@ func runShapesDemo() {
 
 func runCompanyDemo() {
 	myCompany := company.NewCompany()
-	employee1 := company.FullTimeEmployee{1, "Aiym", 700000}
-	employee2 := company.PartTimeEmployee{2, "Balnur", 3000, 8}
+	employee1 := company.FullTimeEmployee{ID: 1, Name: "Aiym", MonthlySalary: 700000}
+	employee2 := company.PartTimeEmployee{ID: 2, Name: "Balnur", HourlyRate: 3000, HoursWorked: 8}
 	fmt.Println("\n=== Company ===")
 	if err := myCompany.AddEmployee(1, employee1); err != nil {
 		fmt.Println("Error: ", err)

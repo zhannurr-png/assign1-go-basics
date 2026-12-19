@@ -11,7 +11,7 @@ func RunMenu(scanner *bufio.Scanner) {
 	account := BankAccount{
 		AccountNumber: "KZ3456",
 		HolderName:    "Zhannur",
-		Balance:       100000,
+		Balance:       0,
 	}
 
 	for {
